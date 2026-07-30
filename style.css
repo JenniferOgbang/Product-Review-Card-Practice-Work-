@@ -1,0 +1,56 @@
+body {
+    background-color: #F2EAE2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.hero {
+     width: 600px; 
+     height: 500px;
+     background-color: #FFFFFF;
+     display: flex;
+     justify-content: flex-end;
+     /* padding: 50px; */
+     /* gap: 20px;    */
+}
+
+.copy {
+    font-family: "Montserrat", sans-serif;
+    font-weight: light;
+    display: flex;
+    flex-direction: column;
+    align-content: space-evenly;
+    padding: 10px 30px 20px 30px;
+}
+
+.perfume {
+    letter-spacing: 5px;
+    font-weight: lighter;
+}
+
+.heading {
+    font-family: "Fraunces", serif;
+    font-size: 23px;
+    font-weight: bold;
+    /* font-style: normal; */
+}
+
+.body {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.amount {
+    font-family: "Fraunces", serif;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: green; */
+}
+
+.button {
+    background-color: red;
+}
