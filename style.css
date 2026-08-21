@@ -27,7 +27,7 @@ body {
 
 .perfume {
     letter-spacing: 5px;
-    font-weight: lighter;
+    font-weight: light;
 }
 
 .heading {
@@ -49,9 +49,17 @@ body {
     justify-content: space-between;
     align-items: center;
     /* background-color: green; */
+
+    p{
+        text-decoration: line-through;
+    }
 }
 
-.button {
-    background-color: 
-
+button {
+    background-color: #587354;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
 }
